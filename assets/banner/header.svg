@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Pedro Landgraf — Business Intelligence and Data Analytics</title><desc id="desc">Dark futuristic banner with cyan and electric blue data visualization elements.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050B16"/><stop offset=".55" stop-color="#0A1D32"/><stop offset="1" stop-color="#07111F"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#0EA5E9" stop-opacity=".28"/><stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#16415B" stroke-opacity=".35" stroke-width="1"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="300" rx="22" fill="url(#bg)"/><rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+<ellipse cx="930" cy="120" rx="300" ry="190" fill="url(#glow)" filter="url(#blur)"/>
+<path d="M0 245 C180 210 260 275 420 226 S700 170 830 205 S1030 230 1200 150" fill="none" stroke="url(#accent)" stroke-opacity=".6" stroke-width="2"/>
+<g opacity=".85" stroke="#22D3EE" fill="none"><path d="M760 215V168h28v47M810 215V130h28v85M860 215V95h28v120M910 215V145h28v70M960 215V75h28v140" stroke-width="2"/><path d="M755 228H1010" stroke-opacity=".6"/></g>
+<g fill="#38BDF8" opacity=".55"><circle cx="760" cy="168" r="3"/><circle cx="810" cy="130" r="3"/><circle cx="860" cy="95" r="3"/><circle cx="910" cy="145" r="3"/><circle cx="960" cy="75" r="3"/></g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif"><text x="72" y="76" fill="#67E8F9" font-size="16" letter-spacing="4">DATA · STRATEGY · TECHNOLOGY</text><text x="68" y="151" fill="#F8FAFC" font-size="58" font-weight="750">PEDRO <tspan fill="#22D3EE">LANDGRAF</tspan></text><text x="73" y="194" fill="#D7E7F5" font-size="21">Business Intelligence  /  Data Analytics  /  Business Performance</text><text x="73" y="232" fill="#8BA8C2" font-size="16">Turning business complexity into actionable intelligence.</text></g>
+<path d="M72 252H475" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+</svg>
